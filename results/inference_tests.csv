@@ -1,0 +1,9 @@
+Type,Sentence,Expected,Predicted,P(positive),Correct
+Clearly positive,"This movie was absolutely wonderful, I loved the acting and the story.",positive,positive,0.966,True
+Clearly negative,"What a terrible film, boring, badly acted and a complete waste of time.",negative,negative,0.002,True
+Negation,This film is not good.,negative,negative,0.164,True
+Double negation,I can not say that this movie is not worth watching.,positive,negative,0.162,False
+Sarcastic,"Oh great, another two hours of my life I will never get back. Just what I needed.",negative,positive,0.858,False
+Very short,Loved it.,positive,positive,0.859,True
+Mixed review,The acting was fantastic but the story was a complete mess.,negative,negative,0.015,True
+Negated bad,"Not a single boring moment, I enjoyed it from start to finish.",positive,negative,0.069,False
